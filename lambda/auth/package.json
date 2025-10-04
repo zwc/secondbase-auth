@@ -1,0 +1,9 @@
+{
+  "name": "auth-lambda",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.901.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
